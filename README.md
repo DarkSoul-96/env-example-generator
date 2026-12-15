@@ -1,5 +1,7 @@
 # env-example-generator — a safe .env.example in one command, secrets never copied
 
+[![CI](https://github.com/DarkSoul-96/env-example-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/env-example-generator/actions/workflows/ci.yml)
+
 For anyone who commits a `.env.example` template: this dependency-free Python
 CLI reads your real `.env`, keeps its comments and structure, and writes the
 same keys with empty values — so no secret can leak into the template.
